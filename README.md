@@ -43,7 +43,3 @@ Ao executar `teste.js`, você verá uma saída no console descrevendo a empresa 
 ## Contribuição
 
 Este projeto foi desenvolvido como atividade acadêmica. Para sugestões ou melhorias, abra uma issue no repositório.
-
-## Licença
-
-Este projeto é para fins educacionais.
